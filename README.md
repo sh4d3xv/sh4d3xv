@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,35:14264A,70:315A91,100:080D1B&height=230&section=header&text=AKONG&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%2F%20ANDROID%20SYSTEMS%20%2F%20ARCHITECTURE&descSize=12&descAlignY=60&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:080D1B,35:14264A,70:315A91,100:080D1B&height=230&section=header&text=Sh4d3x&fontSize=76&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEERING%20%2F%20ANDROID%20SYSTEMS%20%2F%20ARCHITECTURE&descSize=12&descAlignY=60&animation=fadeIn" width="100%" />
 
 <a href="https://t.me/sjWw1"><img src="https://img.shields.io/badge/Telegram-101A30?style=for-the-badge&logo=telegram&logoColor=8AB4F8" /></a>
 <a href="https://open.spotify.com/user/31yaugyf4tg3tbvyzrswpqw3dupa"><img src="https://img.shields.io/badge/Spotify-101A30?style=for-the-badge&logo=spotify&logoColor=1ED760" /></a>
@@ -71,7 +71,7 @@ Exploring application architecture, backend infrastructure, operating systems, c
 ## SELECTED PROJECTS
 
 <!-- PROJECTS:START -->
-### [Spotify-Auto-Resume](https://github.com/akonghaba/Spotify-Auto-Resume)
+### [Spotify-Auto-Resume](https://github.com/sh4d3xv/Spotify-Auto-Resume)
 
 No description provided.
 
@@ -96,25 +96,25 @@ Long-term clarity · Secure design · Intentional decisions
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=akonghaba&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0B1020&title_color=8AB4F8&icon_color=6C8CFF&text_color=C9D1D9" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api?username=sh4d3xv&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0B1020&title_color=8AB4F8&icon_color=6C8CFF&text_color=C9D1D9" width="100%" />
 
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akonghaba&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=8AB4F8&text_color=C9D1D9" width="100%" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=sh4d3xv&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=8AB4F8&text_color=C9D1D9" width="100%" />
 
-<img src="https://streak-stats.demolab.com?user=akonghaba&theme=tokyonight&hide_border=true&background=0B1020&ring=6C8CFF&fire=8AB4F8&currStreakLabel=8AB4F8" width="100%" />
+<img src="https://streak-stats.demolab.com?user=sh4d3xv&theme=tokyonight&hide_border=true&background=0B1020&ring=6C8CFF&fire=8AB4F8&currStreakLabel=8AB4F8" width="100%" />
 
 </div>
 
 ## CONTRIBUTION ACTIVITY
 
 <div align="center">
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=akonghaba&bg_color=0B1020&color=C9D1D9&line=6C8CFF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="100%" />
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=sh4d3xv&bg_color=0B1020&color=C9D1D9&line=6C8CFF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Timeline" width="100%" />
 </div>
 
 ---
 
 <div align="center">
 
-AKONG
+Sh4d3x
 
 SOFTWARE · SYSTEMS · ENGINEERING
 

@@ -1,12 +1,12 @@
-from pathlib import Path
 #!/usr/bin/env python3
+from pathlib import Path
 """Refresh the public repository section in the profile README."""
 import json
 import os
 import urllib.request
 from datetime import datetime
 
-USERNAME = "akonghaba"
+USERNAME = "sh4d3xv"
 README = "README.md"
 START = "<!-- PROJECTS:START -->"
 END = "<!-- PROJECTS:END -->"
@@ -17,7 +17,7 @@ def github_repos():
     request = urllib.request.Request(url, headers={
         "Accept": "application/vnd.github+json",
         "X-GitHub-Api-Version": "2022-11-28",
-        "User-Agent": "akonghaba-profile-readme",
+        "User-Agent": "sh4d3xv-profile-readme",
     })
     token = os.getenv("GITHUB_TOKEN")
     if token:
