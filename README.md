@@ -38,15 +38,15 @@ Exploring application architecture, backend infrastructure, operating systems, c
 
 **LANGUAGES**
 
-<img src="https://skillicons.dev/icons?i=kotlin,java,python,js,ts,cpp,rust,c&theme=dark&perline=4" width="100%" />
+<p align="center"><img src="https://skillicons.dev/icons?i=kotlin,java,python,js,ts,cpp,rust,c&theme=dark&perline=8" height="36" /></p>
 
 **FRAMEWORKS & PLATFORMS**
 
-<img src="https://skillicons.dev/icons?i=android,gradle,react,nextjs,nodejs,html,css,tailwind&theme=dark&perline=4" width="100%" />
+<p align="center"><img src="https://skillicons.dev/icons?i=android,gradle,react,nextjs,nodejs,html,css,tailwind&theme=dark&perline=8" height="36" /></p>
 
 **DATABASE & TOOLS**
 
-<img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,firebase,docker,linux,windows,git,github,vscode&theme=dark&perline=4" width="100%" />
+<p align="center"><img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,firebase,docker,linux,windows,git,github,vscode&theme=dark&perline=8" height="36" /></p>
 
 </div>
 
