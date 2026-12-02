@@ -1,122 +1,143 @@
-<div align="center"><img src="https://capsule-render.vercel.app/api?type=rect&color=0d1117&height=190&section=header&text=AKONG&fontSize=65&fontColor=ffffff&fontAlignY=45&desc=SOFTWARE%20%2F%20SYSTEMS%20%2F%20ENGINEERING&descSize=12&descAlignY=70&animation=fadeIn" width="100%"/><br/><a href="https://t.me/sjWw1">Telegram</a>  · 
-<a href="https://open.spotify.com/user/31yaugyf4tg3tbvyzrswpqw3dupa">Spotify</a>  · 
-<a href="https://instagram.com/rmdnann">Instagram</a>  · 
-<a href="https://tiktok.com/@vx51cau5">TikTok</a>  · 
-Discord: "09x46"
+<div align="center"><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:101D42,70:263F78,100:050816&height=260&section=header&text=AKONG&fontSize=82&fontColor=FFFFFF&fontAlignY=38&desc=SOFTWARE%20ENGINEER%20%7C%20SYSTEM%20ARCHITECT%20%7C%20ANDROID%20ENTHUSIAST&descSize=13&descAlignY=58&animation=fadeIn"/><br/><a href="https://t.me/sjWw1"><img src="https://img.shields.io/badge/Telegram-0D1528?style=for-the-badge&logo=telegram&logoColor=8AB4F8"/></a>
+<a href="https://open.spotify.com/user/31yaugyf4tg3tbvyzrswpqw3dupa"><img src="https://img.shields.io/badge/Spotify-0D1528?style=for-the-badge&logo=spotify&logoColor=1ED760"/></a>
+<a href="https://instagram.com/rmdnann"><img src="https://img.shields.io/badge/Instagram-0D1528?style=for-the-badge&logo=instagram&logoColor=E879A8"/></a>
+<a href="https://tiktok.com/@vx51cau5"><img src="https://img.shields.io/badge/TikTok-0D1528?style=for-the-badge&logo=tiktok&logoColor=FFFFFF"/></a>
+<img src="https://img.shields.io/badge/Discord-09x46-0D1528?style=for-the-badge&logo=discord&logoColor=7289DA"/>
 
 <br/><br/>
 
-Independent Developer / System Enthusiast
+<img src="https://komarev.com/ghpvc/?username=akonghaba&style=for-the-badge&color=263F78&label=PROFILE+VIEWS"/></div>---
 
-</div><br/>01 — PROFILE
+<div align="center">ABOUT ME
 
-I work at the intersection of software engineering, system architecture, and Android internals.
+Building systems. Exploring technology. Engineering solutions.
 
-My interests extend beyond application interfaces into the underlying systems that power them.
-
-Focused on building, modifying, understanding, and refining technology.
-
-<br/>02 — AREAS OF INTEREST
-
-<table>
+</div><table>
 <tr>
-<td width="50%" valign="top">SOFTWARE ENGINEERING
+<td width="58%" valign="top">I work across software engineering, system architecture, and Android system modification.
 
-Application Development
+My interests span application development, backend infrastructure, Android internals, custom ROMs, kernel configurations, and performance engineering.
 
-Software Architecture
-
-Backend Systems
-
-API Design
-
-Database Engineering
+I enjoy understanding how systems work beneath the surface, from application logic to the underlying operating environment.
 
 </td>
-<td width="50%" valign="top">ANDROID SYSTEMS
+<td width="42%" valign="top">CURRENT INTERESTS
+
+- Software Architecture
+- Android Internals
+- Custom ROM Development
+- Kernel & Root Modification
+- System Optimization
+- Backend Engineering
+- Application Development
+
+</td>
+</tr>
+</table><br/>TECH STACK
+
+<div align="center">PROGRAMMING LANGUAGES
+
+<img src="https://skillicons.dev/icons?i=kotlin,java,python,js,ts,cpp,rust,c&theme=dark&perline=8"/><br/><br/>
+
+FRAMEWORKS & DEVELOPMENT
+
+<img src="https://skillicons.dev/icons?i=android,gradle,react,nextjs,nodejs,html,css,tailwind&theme=dark&perline=8"/><br/><br/>
+
+DATABASE & INFRASTRUCTURE
+
+<img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,firebase,docker,linux,windows,git,github,vscode&theme=dark&perline=8"/></div><br/>ANDROID SYSTEM ENGINEERING
+
+<div align="center"><img src="https://img.shields.io/badge/ANDROID%20INTERNALS-111B35?style=for-the-badge&logo=android&logoColor=3DDC84"/>
+<img src="https://img.shields.io/badge/CUSTOM%20ROMS-111B35?style=for-the-badge&logo=android&logoColor=8AB4F8"/>
+<img src="https://img.shields.io/badge/KERNEL%20TUNING-111B35?style=for-the-badge&logo=linux&logoColor=FCC624"/><img src="https://img.shields.io/badge/ROOT%20ENVIRONMENTS-111B35?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SYSTEM%20MODIFICATION-111B35?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PERFORMANCE%20TUNING-111B35?style=for-the-badge"/></div><table>
+<tr>
+<td width="33%" align="center">SYSTEM
 
 Android Internals
 
-Custom ROMs
+Framework Modification
 
-Kernel Modification
+</td>
+<td width="33%" align="center">CUSTOMIZATION
+
+Custom ROMs
 
 Root Environments
 
-System Optimization
+</td>
+<td width="33%" align="center">OPTIMIZATION
+
+Kernel Tuning
+
+Performance Analysis
 
 </td>
 </tr>
-</table><br/>03 — TECHNOLOGY
-
-<div align="center">LANGUAGES
-
-<img src="https://skillicons.dev/icons?i=kotlin,java,python,js,ts,cpp,rust,c&theme=dark"/><br/><br/>
-
-FRAMEWORKS & PLATFORMS
-
-<img src="https://skillicons.dev/icons?i=android,gradle,react,nextjs,nodejs,html,css,tailwind&theme=dark"/><br/><br/>
-
-TOOLS & INFRASTRUCTURE
-
-<img src="https://skillicons.dev/icons?i=linux,windows,docker,git,github,postgres,supabase,sqlite,vscode&theme=dark"/></div><br/>04 — SELECTED WORKS
+</table><br/>FEATURED PROJECTS
 
 <table>
 <tr>
-<td width="50%" valign="top">01. ZENORA
+<td width="50%" valign="top"><div align="center"><img src="https://img.shields.io/badge/01-6C8CFF?style=for-the-badge"/>ZENORA
 
-"ANDROID / MUSIC"
-
-A music platform designed around a refined listening experience, local media management, and online integrations.
+<img src="https://img.shields.io/badge/ANDROID-0D1528?style=flat-square&logo=android&logoColor=3DDC84"/>
+<img src="https://img.shields.io/badge/KOTLIN-0D1528?style=flat-square&logo=kotlin&logoColor=7F52FF"/></div>A modern music application with local media management, playlists, playback controls, and online music integrations.
 
 </td>
-<td width="50%" valign="top">02. NYXSPACE
+<td width="50%" valign="top"><div align="center"><img src="https://img.shields.io/badge/02-6C8CFF?style=for-the-badge"/>NYXSPACE
 
-"ANDROID / SYSTEMS"
-
-An Android utility concept exploring system customization and device-level experiences.
+<img src="https://img.shields.io/badge/ANDROID-0D1528?style=flat-square&logo=android&logoColor=3DDC84"/>
+<img src="https://img.shields.io/badge/SYSTEMS-0D1528?style=flat-square"/></div>An Android utility project exploring system customization, device-level functionality, and performance.
 
 </td>
 </tr>
 <tr>
-<td width="50%" valign="top">03. AETHER BOOST
+<td width="50%" valign="top"><div align="center"><img src="https://img.shields.io/badge/03-6C8CFF?style=for-the-badge"/>AETHER BOOST
 
-"ANDROID / PERFORMANCE"
-
-A system optimization concept focused on performance-related utilities.
+<img src="https://img.shields.io/badge/PERFORMANCE-0D1528?style=flat-square"/>
+<img src="https://img.shields.io/badge/ANDROID-0D1528?style=flat-square&logo=android&logoColor=3DDC84"/></div>A performance optimization concept focused on Android utilities and gaming-related system behavior.
 
 </td>
-<td width="50%" valign="top">04. ABSENSIKU
+<td width="50%" valign="top"><div align="center"><img src="https://img.shields.io/badge/04-6C8CFF?style=for-the-badge"/>ABSENSIKU
 
-"WEB / DATABASE"
-
-A web-based attendance management platform with role-based access control.
+<img src="https://img.shields.io/badge/WEB-0D1528?style=flat-square&logo=googlechrome"/>
+<img src="https://img.shields.io/badge/SUPABASE-0D1528?style=flat-square&logo=supabase&logoColor=3ECF8E"/></div>A web-based attendance management platform featuring role-based access and database integration.
 
 </td>
 </tr>
-</table><br/>05 — ENGINEERING PHILOSOPHY
+</table><br/>ENGINEERING PRINCIPLES
 
-<div align="center">Understand the system before changing it.
+<div align="center"><table>
+<tr>
+<td align="center" width="33%"><img src="https://img.shields.io/badge/01-263F78?style=for-the-badge"/>ARCHITECTURE
 
-<br/>"PRECISION"   /   "STRUCTURE"   /   "RELIABILITY"
+Design with structure and purpose.
 
-"PERFORMANCE"   /   "MAINTAINABILITY"   /   "SECURITY"
+</td>
+<td align="center" width="33%"><img src="https://img.shields.io/badge/02-263F78?style=for-the-badge"/>RELIABILITY
 
-</div><br/>06 — GITHUB ACTIVITY
+Build for consistency and stability.
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=akonghaba&show_icons=true&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=ffffff&icon_color=8b949e&text_color=c9d1d9" width="49%"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akonghaba&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9" width="49%"/><br/><br/>
+</td>
+<td align="center" width="33%"><img src="https://img.shields.io/badge/03-263F78?style=for-the-badge"/>PERFORMANCE
 
-<img src="https://streak-stats.demolab.com?user=akonghaba&theme=github-dark-blue&hide_border=true&background=0D1117" width="70%"/><br/><br/>
+Optimize without sacrificing quality.
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=akonghaba&bg_color=0d1117&color=c9d1d9&line=64748b&point=ffffff&area=true&hide_border=true" width="100%"/></div><br/>---
+</td>
+</tr>
+</table></div><br/>GITHUB ANALYTICS
 
-<div align="center">AKONG
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=akonghaba&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0B1020&title_color=8AB4F8&icon_color=6C8CFF&text_color=C9D1D9"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akonghaba&layout=compact&hide_border=true&theme=tokyonight&bg_color=0B1020&title_color=8AB4F8&text_color=C9D1D9"/><br/><br/>
 
-<sub>SOFTWARE · SYSTEMS · ENGINEERING</sub>
+<img width="75%" src="https://streak-stats.demolab.com?user=akonghaba&theme=tokyonight&hide_border=true&background=0B1020&ring=6C8CFF&fire=8AB4F8&currStreakLabel=8AB4F8"/></div><br/>CONTRIBUTION ACTIVITY
 
-<br/><br/>
+<div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akonghaba&bg_color=0B1020&color=C9D1D9&line=6C8CFF&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Timeline"/></div><br/>CONNECT
 
-<sub>© AKONG — BUILT WITH INTENT.</sub>
+<div align="center"><a href="https://github.com/akonghaba">
+<img src="https://img.shields.io/badge/GITHUB-AKONGHABA-263F78?style=for-the-badge&logo=github&logoColor=white"/>
+</a><br/><br/>
 
-</div>
+Independent by design. Precise by engineering.
+
+<br/><img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:050816,35:101D42,70:263F78,100:050816&height=130&section=footer"/></div>
