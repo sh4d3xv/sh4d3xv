@@ -1,3 +1,4 @@
+from pathlib import Path
 #!/usr/bin/env python3
 """Refresh the public repository section in the profile README."""
 import json
