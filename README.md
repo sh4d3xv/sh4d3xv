@@ -71,7 +71,11 @@ Exploring application architecture, backend infrastructure, operating systems, c
 ## SELECTED PROJECTS
 
 <!-- PROJECTS:START -->
-_Project list is generated automatically from public repositories._
+### [Spotify-Auto-Resume](https://github.com/akonghaba/Spotify-Auto-Resume)
+
+No description provided.
+
+**Kotlin** · ★ 1 · Updated 2026-11-09
 <!-- PROJECTS:END -->
 
 ## ENGINEERING PRINCIPLES
