@@ -6,7 +6,7 @@
 
 <br/><br/>
 
-"SOFTWARE ENGINEERING"  ·  "SYSTEM DESIGN"  ·  "APPLICATION DEVELOPMENT"
+"SOFTWARE ENGINEERING" · "ANDROID SYSTEMS" · "SYSTEM ARCHITECTURE"
 
 </div>---
 
@@ -16,7 +16,9 @@
 
 Software engineer focused on the architecture, development, and evolution of software systems.
 
-Working across application engineering, system design, backend development, and infrastructure.
+Exploring application engineering, Android internals, system modification, and infrastructure.
+
+Interested in understanding how software interacts with hardware beneath the interface.
 
 I value precision, maintainability, performance, and engineering decisions that stand the test of time.
 
@@ -24,17 +26,35 @@ I value precision, maintainability, performance, and engineering decisions that 
 <td width="40%" valign="top">CURRENT FOCUS
 
 - Software Architecture
-- Android Engineering
-- Backend Systems
+- Android Internals
+- Custom ROMs
+- Kernel & Root Modification
 - System Optimization
-- Application Design
-- Emerging Technologies
+- Backend Engineering
+- Application Development
 
 </td>
 </tr>
 </table>TECHNICAL ECOSYSTEM
 
-<div align="center"><img src="https://skillicons.dev/icons?i=kotlin,java,python,js,ts,cpp,rust,c&theme=dark&perline=8"/><img src="https://skillicons.dev/icons?i=android,gradle,react,nextjs,html,css,tailwind,nodejs&theme=dark&perline=8"/><img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,firebase,docker,linux,windows,git,github,vscode&theme=dark&perline=8"/></div>SELECTED PROJECTS
+<div align="center"><img src="https://skillicons.dev/icons?i=kotlin,java,python,js,ts,cpp,rust,c&theme=dark&perline=8"/><img src="https://skillicons.dev/icons?i=android,gradle,react,nextjs,html,css,tailwind,nodejs&theme=dark&perline=8"/><img src="https://skillicons.dev/icons?i=postgres,supabase,sqlite,firebase,docker,linux,windows,git,github,vscode&theme=dark&perline=8"/></div>ANDROID SYSTEM ENGINEERING
+
+<div align="center"><img src="https://img.shields.io/badge/ANDROID_INTERNALS-111827?style=for-the-badge&logo=android&logoColor=3DDC84"/>
+<img src="https://img.shields.io/badge/CUSTOM_ROMS-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/KERNEL_TUNING-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/ROOT_ENVIRONMENTS-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/SYSTEM_MODIFICATION-111827?style=for-the-badge"/>
+<img src="https://img.shields.io/badge/PERFORMANCE_TUNING-111827?style=for-the-badge"/></div>Areas of interest:
+
+- Android framework and system internals
+- Custom ROMs and firmware modification
+- Root environments and system modules
+- Kernel configuration and tuning
+- Boot process and system behavior
+- Performance analysis and optimization
+- Android customization and debugging
+
+SELECTED PROJECTS
 
 <table>
 <tr>
@@ -65,7 +85,17 @@ I value precision, maintainability, performance, and engineering decisions that 
 
 </td>
 </tr>
-</table>ENGINEERING PRINCIPLES
+</table>ARCHITECTURE & ENGINEERING
+
+<div align="center">SOFTWARE ARCHITECTURE| SYSTEM ENGINEERING
+Clean Architecture| Android Internals
+Domain-Driven Design| Kernel Configuration
+Modular Architecture| Root Environments
+Microservices| System Optimization
+Event-Driven Architecture| Performance Analysis
+REST API Design| Firmware Modification
+
+</div>ENGINEERING PRINCIPLES
 
 <div align="center">ARCHITECTURE| RELIABILITY| PERFORMANCE
 Structured systems| Predictable behavior| Efficient execution
@@ -73,9 +103,15 @@ Structured systems| Predictable behavior| Efficient execution
 MAINTAINABILITY| SECURITY| PRECISION
 Long-term clarity| Secure by design| Intentional decisions
 
+</div>DEVELOPMENT ENVIRONMENT
+
+<div align="center"><img src="https://skillicons.dev/icons?i=windows,linux,git,github,vscode,idea,docker&theme=dark"/><br/><br/>
+
+"DESKTOP WORKSTATION" · "LINUX" · "WINDOWS" · "GIT" · "GITHUB" · "GRADLE"
+
 </div>GITHUB ANALYTICS
 
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=akonghaba&show_icons=true&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=ffffff&icon_color=8b949e&text_color=c9d1d9&rank_icon=github"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akonghaba&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9"/><img width="70%" src="https://streak-stats.demolab.com?user=akonghaba&theme=github-dark-blue&hide_border=true&background=0D1117"/></div>CONTRIBUTION GRAPH
+<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=akonghaba&show_icons=true&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=ffffff&icon_color=8b949e&text_color=c9d1d9&rank_icon=github"/><img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=akonghaba&layout=compact&hide_border=true&theme=github_dark&bg_color=0d1117&title_color=ffffff&text_color=c9d1d9"/><br/><img width="70%" src="https://streak-stats.demolab.com?user=akonghaba&theme=github-dark-blue&hide_border=true&background=0D1117"/></div>CONTRIBUTION GRAPH
 
 <div align="center"><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=akonghaba&bg_color=0d1117&color=c9d1d9&line=64748b&point=ffffff&area=true&hide_border=true"/></div>---
 
@@ -87,4 +123,4 @@ AKONG
 
 "ENGINEERED WITH INTENT."
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:64748b,100:020617&section=footer"/></div>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=rect&height=2&color=0:020617,50:64748b,100:020617&section=footer"/></div>
