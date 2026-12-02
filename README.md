@@ -1,10 +1,10 @@
 <div align="center">AKONG
 
-Independent Software Developer
+Software Engineer · Systems Architect · Independent Developer
+
+Software Architecture · Systems Engineering · Application Development
 
 Indonesia
-
-Developing software across mobile, web, and emerging technologies.
 
 <a href="https://t.me/sjWw1"><img src="https://img.shields.io/badge/Telegram-26A5E4?style=flat-square&logo=telegram&logoColor=white"/></a>
 <a href="https://open.spotify.com/user/31yaugyf4tg3tbvyzrswpqw3dupa"><img src="https://img.shields.io/badge/Spotify-1DB954?style=flat-square&logo=spotify&logoColor=white"/></a>
@@ -14,42 +14,55 @@ Developing software across mobile, web, and emerging technologies.
 
 </div>---
 
-About
+Professional Profile
 
-Independent developer interested in software engineering, application architecture, and emerging technologies.
+Independent software engineer focused on designing, developing, and evolving software systems.
 
-Focused on building digital products, exploring new technical ecosystems, and understanding how complex systems work.
+My interests span application architecture, distributed computing, backend infrastructure, mobile engineering, and artificial intelligence.
 
-Areas of Interest
+I value architectural consistency, engineering precision, maintainability, and solutions designed to operate beyond their initial requirements.
 
-- Mobile Application Development
-- Full-Stack Engineering
-- Artificial Intelligence
-- Backend Systems
-- Software Architecture
-- Open-Source Software
-- Cloud Infrastructure
+Engineering Domains
+
+- Software Architecture & System Design
+- Distributed Systems Engineering
+- Native Android Development
+- Backend & API Engineering
+- Database Design & Data Management
+- AI Agent Infrastructure
+- Cloud & Infrastructure Engineering
+- Application Security
+- Automation & DevOps
 
 Selected Projects
-
-Project| Description
-ZENORA| Android music application with local library, playlists, and online music integrations
-NYXSPACE| Android utility and system customization project
-AETHER BOOST| Android gaming optimization concept
-AbsensiKu| Web-based attendance management system with Supabase integration
-
-Current Development
 
 ZENORA
 
 Modern Android music application.
 
-- Native Android development
-- Local music library management
-- Playback engine and playlists
-- Online music discovery
-- API integrations
-- Modern interface architecture
+- Native Android architecture
+- Local media indexing
+- Playback and media session management
+- Playlist and library management
+- Online music provider integrations
+- Modern interface engineering
+
+NYXSPACE
+
+Android utility and system customization project.
+
+AETHER BOOST
+
+Android gaming optimization concept.
+
+AbsensiKu
+
+Web-based attendance management platform.
+
+- Supabase integration
+- Role-based access control
+- Database policies
+- Web application architecture
 
 Technology Stack
 
@@ -57,47 +70,84 @@ Programming Languages
 
 Kotlin · Java · Python · TypeScript · JavaScript · Rust · Go · C · C++
 
-Mobile & Frontend
+Mobile Engineering
 
-Android SDK · Jetpack Compose · React · Next.js · React Native · Expo · Tailwind CSS · Material UI
+Android SDK · Jetpack Compose · Android Jetpack · Kotlin Coroutines · Kotlin Flow · Room · Media3 · Gradle · Material Design
 
-Backend & API
+Frontend Engineering
 
-Node.js · Bun · FastAPI · Spring Boot · Express.js · GraphQL · REST API · WebSocket
+React · Next.js · React Native · Expo · Vite · Tailwind CSS · Shadcn UI
+
+Backend Engineering
+
+Node.js · Bun · Spring Boot · FastAPI · Django · Express.js · NestJS · GraphQL · REST API · gRPC · WebSocket
 
 Database & Storage
 
-PostgreSQL · MySQL · MongoDB · Redis · SQLite · Supabase · Firebase
+PostgreSQL · MySQL · MongoDB · Redis · SQLite · Supabase · Firebase · Prisma · Drizzle ORM
 
-AI & Machine Learning
+AI & Agent Engineering
 
-OpenAI API · Anthropic API · LangChain · LangGraph · RAG · MCP · Vector Databases · AI Agents
+OpenAI API · Anthropic API · LangChain · LangGraph · Model Context Protocol · Retrieval-Augmented Generation · Vector Databases · AI Agents · Tool Calling
 
 Cloud & Infrastructure
 
-Docker · Kubernetes · Linux · Nginx · AWS · Google Cloud · Cloudflare · Vercel
+Linux · Docker · Kubernetes · Nginx · AWS · Google Cloud · Cloudflare · Vercel · Terraform
 
 DevOps & Automation
 
-Git · GitHub Actions · CI/CD · GitHub CLI · Bash · Python Automation
+Git · GitHub Actions · CI/CD · GitHub CLI · Bash · Python Automation · Containerization · Release Engineering
 
 Security & Web3
 
-OAuth 2.0 · JWT · HTTPS · Solidity · Ethereum · Foundry · Smart Contracts
+OAuth 2.0 · OpenID Connect · JWT · TLS · OWASP · Solidity · Ethereum · Foundry · Smart Contracts · Zero-Knowledge Proofs
 
-Architecture & Engineering
+Software Architecture
 
-Clean Architecture · MVVM · Microservices · Domain-Driven Design · SOLID Principles · Design Patterns
+- Clean Architecture
+- Hexagonal Architecture
+- Domain-Driven Design
+- Microservices Architecture
+- Event-Driven Architecture
+- Modular Architecture
+- CQRS & Event Sourcing
+- Repository Pattern
+- Dependency Injection
+- SOLID Principles
+- Test-Driven Development
+
+Engineering Practices
+
+- System Design & Technical Planning
+- API Contract Design
+- Database Normalization
+- Performance Optimization
+- Code Quality & Maintainability
+- Automated Testing
+- Version Control & Code Review
+- Continuous Integration
+- Security-Oriented Development
+- Technical Documentation
 
 Development Environment
 
-Android · Linux · Termux · Git · GitHub · Gradle · OpenCode
+Linux · Android · Termux · Git · GitHub · Gradle · OpenCode
 
-GitHub Statistics
+GitHub Analytics
 
-<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=akonghaba&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akonghaba&layout=compact&hide_border=true&theme=github_dark" /><img src="https://streak-stats.demolab.com?user=akonghaba&theme=github-dark-blue&hide_border=true" /></div>---
+<div align="center"><img src="https://github-readme-stats.vercel.app/api?username=akonghaba&show_icons=true&hide_border=true&theme=github_dark&rank_icon=github" /><img src="https://github-readme-stats.vercel.app/api/top-langs/?username=akonghaba&layout=compact&hide_border=true&theme=github_dark" /><img src="https://streak-stats.demolab.com?user=akonghaba&theme=github-dark-blue&hide_border=true" /></div>Contact
+
+For technical discussions, collaborations, and development inquiries:
+
+- Telegram: "@sjWw1" (https://t.me/sjWw1)
+- Instagram: "@rmdnann" (https://instagram.com/rmdnann)
+- TikTok: "@vx51cau5" (https://tiktok.com/@vx51cau5)
+- Discord: "09x46"
+
+---
 
 <div align="center">AKONG
-Indonesia
+
+Software Engineering · Indonesia
 
 </div>
