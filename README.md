@@ -75,7 +75,7 @@ Exploring application architecture, backend infrastructure, operating systems, c
 
 ZENORA — Music Without Limits. Local-first Android player with Spotify and YouTube Music providers.
 
-**Kotlin** · ★ 0 · Updated 2026-12-05
+**Kotlin** · ★ 0 · Updated 2026-12-06
 
 ### [kernel-backup-temp.](https://github.com/sh4d3xv/kernel-backup-temp.)
 
