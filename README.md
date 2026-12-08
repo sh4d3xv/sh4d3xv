@@ -71,12 +71,6 @@ Exploring application architecture, backend infrastructure, operating systems, c
 ## SELECTED PROJECTS
 
 <!-- PROJECTS:START -->
-### [zenora](https://github.com/sh4d3xv/zenora)
-
-ZENORA — Music Without Limits. Local-first Android player with Spotify and YouTube Music providers.
-
-**Kotlin** · ★ 0 · Updated 2026-12-07
-
 ### [kernel-backup-temp.](https://github.com/sh4d3xv/kernel-backup-temp.)
 
 No description provided.
