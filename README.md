@@ -71,12 +71,6 @@ Exploring application architecture, backend infrastructure, operating systems, c
 ## SELECTED PROJECTS
 
 <!-- PROJECTS:START -->
-### [sh4d3xv.github.io](https://github.com/sh4d3xv/sh4d3xv.github.io)
-
-Personal digital identity website for sh4d3x
-
-**TypeScript** · ★ 0 · Updated 2026-12-12
-
 ### [zenora](https://github.com/sh4d3xv/zenora)
 
 ZENORA — Music Without Limits. Local-first Android player with Spotify and YouTube Music providers.
