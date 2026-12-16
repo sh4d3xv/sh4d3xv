@@ -71,6 +71,18 @@ Exploring application architecture, backend infrastructure, operating systems, c
 ## SELECTED PROJECTS
 
 <!-- PROJECTS:START -->
+### [shade](https://github.com/sh4d3xv/shade)
+
+No description provided.
+
+**CSS** · ★ 0 · Updated 2026-12-16
+
+### [sh4d3xv.github.io](https://github.com/sh4d3xv/sh4d3xv.github.io)
+
+Personal digital identity website for sh4d3x
+
+**TypeScript** · ★ 0 · Updated 2026-12-16
+
 ### [threard](https://github.com/sh4d3xv/threard)
 
 No description provided.
